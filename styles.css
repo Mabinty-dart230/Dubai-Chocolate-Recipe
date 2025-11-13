@@ -1,0 +1,16 @@
+table {
+    border: 2px solid black;
+}
+
+th {
+    border-bottom: 2px solid red;
+}
+
+td {
+    border: 2px solid blue;
+}
+
+.Captions {
+    font-style: italic;
+    border: none;
+}
